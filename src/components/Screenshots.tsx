@@ -50,16 +50,8 @@ const Screenshots = () => {
                 <img 
                   src={screen.image} 
                   alt={`${screen.label} - ${screen.subtitle}`}
-                  className="w-full h-auto rounded-xl shadow-lg"
+                  className="w-full h-[500px] object-cover object-top rounded-xl shadow-lg"
                 />
-                <div className="mt-4 text-center">
-                  <h3 className="text-lg font-bold text-foreground">
-                    {screen.label}
-                  </h3>
-                  <p className="text-sm text-muted-foreground">
-                    {screen.subtitle}
-                  </p>
-                </div>
               </div>
             </div>
           ))}
